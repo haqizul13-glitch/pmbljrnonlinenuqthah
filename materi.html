@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Materi Pembelajaran</title>
+    <link rel="stylesheet" href="materi.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d6efd">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+
+</head>
+
+<body>
+
+    <!-- MODAL DAFTAR GOOGLE FORM -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal-box">
+            <h2>Email belum terdaftar</h2>
+            <p>
+                Email Anda belum terdaftar di sistem kami.
+                Silakan daftar terlebih dahulu melalui Google Form.
+            </p>
+
+            <div class="modal-actions">
+                <button class="btn-secondary" onclick="closeModal()">Batal</button>
+                <button class="btn-primary" onclick="goToForm()">Silakan Daftar</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- NAVBAR PREMIUM -->
+    <header class="premium-navbar">
+        <div class="nav-left">
+            <div class="premium-logo">
+                Nuqthah<span>Learn</span>
+            </div>
+        </div>
+
+        <nav class="nav-center">
+            <a href="index.html">Beranda</a>
+            <a href="materi.html" class="active">Materi</a>
+            <a href="#">Kelas</a>
+            <a href="#">Sertifikat</a>
+        </nav>
+
+        <div class="nav-right">
+            <div class="user-dropdown" onclick="toggleDropdown()">
+                <div class="avatar">N</div>
+                <span class="username">Peserta</span>
+            </div>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="#">Dashboard</a>
+                <a href="#">Profil</a>
+                <a href="#" onclick="logout()">Logout</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Materi Pembelajaran Online</h1>
+        <p>Pilih kelas di bawah, masukkan email, dan akses materi.</p>
+    </section>
+
+    <!-- PROGRESS BAR -->
+    <section class="progress-section">
+        <h3>Progress Belajar</h3>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </section>
+
+    <!-- FILTER KELAS -->
+    <section class="filter">
+        <button onclick="showAll()">Semua</button>
+        <button onclick="showClass('dasar')">Kelas Dasar</button>
+        <button onclick="showClass('menengah')">Kelas Menengah</button>
+        <button onclick="showClass('intensif')">Kelas Intensif</button>
+        <button onclick="showClass('elite')">Kelas Elite</button>
+    </section>
+
+    <!-- MENU / KARTU MATERI -->
+    <section class="menu">
+        <div class="menu-card dasar" onclick="accessMaterial('dasar', 'https://drive.google.com/drive/folder_dasar')">
+            <h3>📘 Kelas Dasar</h3>
+            <p>Materi pengantar & PDF</p>
+            <button>Akses Materi</button>
+        </div>
+
+        <div class="menu-card menengah"
+            onclick="accessMaterial('menengah', 'https://drive.google.com/drive/folder_menengah')">
+            <h3>📗 Kelas Menengah</h3>
+            <p>Materi lanjutan & tugas</p>
+            <button>Akses Materi</button>
+        </div>
+
+        <div class="menu-card intensif"
+            onclick="accessMaterial('intensif', 'https://drive.google.com/drive/folder_intensif')">
+            <h3>📕 Kelas Intensif</h3>
+            <p>Bimbingan & sertifikat</p>
+            <button>Akses Materi</button>
+        </div>
+
+        <div class="menu-card elite" onclick="accessMaterial('elite', 'https://drive.google.com/drive/folder_elite')">
+            <h3>🏆 Kelas Elite</h3>
+            <p>Materi eksklusif & video</p>
+            <button>Akses Materi</button>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- FLOATING WA -->
+    <div class="footer-bottom">
+        © 2026 Nuqthah Learning Center. All rights reserved.
+    </div>
+    <div class="wa-float" onclick="openWhatsApp()">💬</div>
+
+    <script src="materi.js"></script>
+</body>
+
+</html>
